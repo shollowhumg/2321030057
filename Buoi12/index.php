@@ -1,3 +1,12 @@
+<?php
+    session_start();
+    if (!isset($_SESSION['dangNhapThanhCong']) || $_SESSION['dangNhapThanhCong'] !== "sucses") {
+        header('Location: dangnhap.php');
+        exit;
+    }
+
+    include("connet.php");
+?>
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -33,12 +42,6 @@
     </style>
 </head>
 <body>
-    <?php
-        session_start();
-        if(!isset($_SESSION['dangNhapThanhCong']) && !$_SESSION['dangNhapThanhCong'] == "sucses"){
-            header('location: dangnhap.php');
-        }
-    ?>
     <nav>
         <ul>
             <li><a href="index.php?trang=taikhoan">Tài khoản</a></li>
@@ -63,7 +66,23 @@
                     session_destroy();
                     header('location: dangnhap.php');
                     break;
-            } 
+                case "themtaikhoan":
+                case "themmoitaikhoan":
+                    include("themmoitaikhoan.php"); 
+                    break;
+
+                case "xoataikhoan":
+                    include("xoataikhoan.php");
+                    break;
+                
+                case"capnhattaikhoan":
+                    include("capnhattaikhoan.php");   
+                    break;
+       
+                 case"themtheloai":
+                    include("themtheloai.php");
+                    break;
+                    }  
         }
     ?>
 </body>

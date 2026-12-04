@@ -23,6 +23,7 @@ header{
 
 }
 .lien-ket-muc{
+    /* text-decoration-line:none  xóa bỏ hoàn toàn các đường kẻ trang trí trên văn bản */
     text-decoration-line: none;
     color:#BCBBBF;
 }
@@ -90,23 +91,18 @@ h3{
 
 .dong-nhan-vat{
     display:flex;
+    padding: 10px;
+    margin: 5px;
     
-    
-    margin:20px auto;
-    
+    gap: 3px;
 
-    
-    
-    
     img{
-        width:100px;
-        height:100px;
+        width:120px;
+        height:120px;
         border-radius: 50%;
 
 
     }
 
-    phim{
-        
-    }
+    
 }

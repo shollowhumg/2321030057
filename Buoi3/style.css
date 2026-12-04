@@ -1,16 +1,37 @@
+/* Chon phan tu theo ten the (element selector) */
 h3{
     color:red;
     background-color: blueviolet;
 }
 
+/* Chon phan tu theo id: trong HTML viet id="tieu1" */
 #tieu1{
     background-color: blue;
 }
 
+/* Chon phan tu theo class: trong HTML viet class="tieu2" */
 .tieu2{
     color:red;
 }
 
+/* Chon the div co class="we4" */
 div.we4{
     background-color: blueviolet;
 } 
+
+/*
+   Cac thuoc tinh CSS thuong dung:
+   color: mau chu;                 vi du: color: red;
+   background-color: mau nen;      vi du: background-color: #f0f0f0;
+   font-size: co chu;              vi du: font-size: 20px;
+   font-family: font chu;          vi du: font-family: Arial, sans-serif;
+   font-weight: do dam;            vi du: font-weight: bold;
+   text-align: can chu;            vi du: text-align: center;
+   width / height: chieu rong / cao;
+   margin: khoang cach ben ngoai;
+   padding: khoang cach ben trong;
+   border: vien;                   vi du: border: 1px solid black;
+   border-radius: bo tron goc;     vi du: border-radius: 8px;
+   display: cach hien thi;         vi du: display: flex;
+*/
+
